@@ -1,0 +1,59 @@
+:root {
+  /* Core Surfaces - Obsidian & Dark Steel */
+  --bg-obsidian: #08090b;
+  --bg-surface: #0e1015;
+  --bg-elevated: #14171f;
+  --bg-card: #181c26;
+  --bg-card-hover: #1e2330;
+  --bg-glass: rgba(14, 16, 21, 0.84);
+
+  /* Metallic Silver & Text */
+  --text-primary: #f0f3f8;
+  --text-silver: #c9d1dc;
+  --text-secondary: #9aa4b4;
+  --text-muted: #677182;
+
+  /* Forged Gold Palette */
+  --gold-bright: #f2cf66;
+  --gold-primary: #d4af37;
+  --gold-deep: #9e7b1c;
+  --gold-glow: rgba(212, 175, 55, 0.22);
+  --gold-subtle: rgba(212, 175, 55, 0.08);
+  --gold-gradient: linear-gradient(135deg, #f5d87a 0%, #d4af37 52%, #a67c1e 100%);
+  --silver-gradient: linear-gradient(135deg, #ffffff 0%, #c9d1dc 55%, #7c8798 100%);
+
+  /* Borders & Hairlines */
+  --border-steel: rgba(201, 209, 220, 0.12);
+  --border-steel-strong: rgba(201, 209, 220, 0.24);
+  --border-gold: rgba(212, 175, 55, 0.34);
+  --border-gold-strong: rgba(242, 207, 102, 0.65);
+
+  /* Status */
+  --success: #2dd4bf;
+  --error: #fb7185;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1da851;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1280px;
+  --section-pad: clamp(4.5rem, 8vw, 7.5rem);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Motion */
+  --ease-precision: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-precision);
+  --transition-base: 320ms var(--ease-precision);
+  --transition-slow: 520ms var(--ease-precision);
+
+  /* Shadows */
+  --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.45);
+  --shadow-gold: 0 10px 30px rgba(212, 175, 55, 0.18);
+}
